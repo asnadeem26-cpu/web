@@ -14,3 +14,31 @@ button{
     background-color: rgb(236, 170, 26);
     color: white;
 }
+.sel{
+    margin-left: 25px;
+}
+a{
+    margin-left: 100px;
+    text-decoration: none;
+}
+.logo{
+    margin-top: 20px;
+    margin-left: 15px;
+    margin-right: 20px;
+}
+#bar{
+    margin-left: 20px;
+}
+.ol{
+display: flex;
+flex-direction: row;
+gap: 20px;
+
+}
+.conup{
+    background-color: #031a6d;
+}
+.containermain{width: 50px;
+    height: 100px;
+
+}
